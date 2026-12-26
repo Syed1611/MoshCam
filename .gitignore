@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.spec
+dist/
+build/
+build_stage/
+.pytest_cache/
+recordings/
+*.mp4
+*.mkv
+*.avi
+.DS_Store
+Thumbs.db
