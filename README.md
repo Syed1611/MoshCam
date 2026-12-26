@@ -10,7 +10,7 @@ Unlike shader "glitch" filters, **MoshCam** manipulates real constrained-baselin
 
 ## Single-File Portable App (`MoshCam.exe`)
 
-Download **`MoshCam-v2.5.1-win64.zip`** from [GitHub Releases](https://github.com/NiftySnek173/MoshCam/releases/latest), extract it, and double-click **`MoshCam.exe`**:
+Download **`MoshCam-v2.5.1-win64.zip`** from [GitHub Releases](https://github.com/Syed1611/MoshCam/releases/latest), extract it, and double-click **`MoshCam.exe`**:
 
 - **Literally one EXE** (`--onefile` — no `_internal\` folder, no `.bat` files, no Python/pip/FFmpeg required).
 - **Camera stays OFF on launch** until you click **`START CAMERA`**.

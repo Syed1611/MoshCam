@@ -22,7 +22,7 @@ APP_NAME = "MoshCam"
 APP_VERSION = "2.5.1"
 
 # Read-only GitHub release check for MoshCam + upstream Supermosh commit watch.
-APP_REPO: str | None = "NiftySnek173/MoshCam"
+APP_REPO: str | None = "Syed1611/MoshCam"
 SUPERMOSH_REPO = "supermosh/supermosh.github.io"
 
 UNITY_CAPTURE_ZIP_URL = (
