@@ -6,6 +6,12 @@
 
 Unlike shader "glitch" filters, **MoshCam** manipulates real constrained-baseline H.264 packets (`I`-frames and `P`-frames) live via **PyAV (`libavcodec`)** — zero B-frames, 1 reference frame, suppressed scenecuts, and live packet replay/dropping — strictly matching your **camera driver's native default 16:9 resolution and FPS 1:1**.
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="MoshCam v2.5.1 control panel showing native camera selection, OBS and Direct Hook outputs, hotkey customization, and live effect deck" width="540" />
+  <br />
+  <sub><em>MoshCam v2.5.1 UI (screenshot shows customized Numpad hotkeys <code>Num1</code>–<code>Num7</code>; defaults are <code>F6</code>–<code>F10</code>).</em></sub>
+</p>
+
 ---
 
 ## Single-File Portable App (`MoshCam.exe`)
@@ -38,7 +44,7 @@ Which option should you pick?
 
 ## Security Design
 
-- **No silent auto-execution:** The GitHub update watcher (`supermosh/supermosh.github.io`, plus `APP_REPO` once published) is **strictly read-only**—it only shows a clickable notice, never downloads or runs remote app code behind your back.
+- **No silent auto-execution:** The GitHub update watcher (`supermosh/supermosh.github.io` and `Syed1611/MoshCam`) is **strictly read-only**—it only shows a clickable notice, never downloads or runs remote app code behind your back.
 - **Download hardening:** HTTPS-only, allowlisted GitHub hosts (`github.com` / `codeload.github.com`), 50 MB download / 100 MB extract caps, Zip-Slip path traversal checks, PE `MZ` header check, and recorded SHA-256 verification.
 - **Explicit elevation:** Standard Windows UAC prompt (`ShellExecuteExW` with `runas`) only after an in-app explanation.
 - **Single-instance guard:** Prevents duplicate windows from fighting over the same webcam.
